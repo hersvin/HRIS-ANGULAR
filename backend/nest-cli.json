@@ -1,0 +1,131 @@
+{
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/portal/src",
+  "monorepo": true,
+  "root": "apps/portal",
+  "compilerOptions": {
+    "webpack": true,
+    "tsConfigPath": "apps/portal/tsconfig.app.json"
+  },
+  "projects": {
+    "portal": {
+      "type": "application",
+      "root": "apps/portal",
+      "entryFile": "main",
+      "sourceRoot": "apps/portal/src",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/portal/tsconfig.app.json"
+      }
+    },
+    "conference": {
+      "type": "application",
+      "root": "apps/conference",
+      "entryFile": "main",
+      "sourceRoot": "apps/conference/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/conference/tsconfig.app.json"
+      }
+    },
+    "riderszoneph": {
+      "type": "application",
+      "root": "apps/riderszoneph",
+      "entryFile": "main",
+      "sourceRoot": "apps/riderszoneph/src",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/riderszoneph/tsconfig.app.json"
+      }
+    },
+    "bentap": {
+      "type": "application",
+      "root": "apps/bentap",
+      "entryFile": "main",
+      "sourceRoot": "apps/bentap/src",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/bentap/tsconfig.app.json"
+      }
+    },
+    "kaduoco": {
+      "type": "application",
+      "root": "apps/kaduoco",
+      "entryFile": "main",
+      "sourceRoot": "apps/kaduoco/src",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/kaduoco/tsconfig.app.json"
+      }
+    },
+    "alagain-seller": {
+      "type": "application",
+      "root": "apps/alagain-seller",
+      "entryFile": "main",
+      "sourceRoot": "apps/alagain-seller/src",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/alagain-seller/tsconfig.app.json"
+      }
+    },
+    "alagain-buyer": {
+      "type": "application",
+      "root": "apps/alagain-buyer",
+      "entryFile": "main",
+      "sourceRoot": "apps/alagain-buyer/src",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/alagain-buyer/tsconfig.app.json"
+      }
+    },
+    "aot": {
+      "type": "application",
+      "root": "apps/aot",
+      "entryFile": "main",
+      "sourceRoot": "apps/aot/src",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/aot/tsconfig.app.json"
+      }
+    },
+    "hrclap-sso": {
+      "type": "application",
+      "root": "apps/hrclap/apps/sso",
+      "sourceRoot": "apps/hrclap/apps/sso/src",
+      "entryFile": "main",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/hrclap/apps/sso/tsconfig.app.json"
+      }
+    },
+    "hrclap-recruitment": {
+      "type": "application",
+      "root": "apps/hrclap/apps/recruitment/recruitment",
+      "sourceRoot": "apps/hrclap/apps/recruitment/recruitment/src",
+      "entryFile": "main",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/hrclap/apps/recruitment/recruitment/tsconfig.app.json"
+      }
+    },
+    "hrclap-big-data": {
+      "type": "application",
+      "root": "apps/hrclap/apps/recruitment/big-data",
+      "sourceRoot": "apps/hrclap/apps/recruitment/big-data/src",
+      "entryFile": "main",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/hrclap/apps/recruitment/big-data/tsconfig.app.json"
+      }
+    },
+    "hrclap-automation": {
+      "type": "application",
+      "root": "apps/hrclap/apps/recruitment/automation",
+      "sourceRoot": "apps/hrclap/apps/recruitment/automation/src",
+      "entryFile": "main",
+      "compilerOptions": {
+        "assets": ["public/**/*"],
+        "tsConfigPath": "apps/hrclap/apps/recruitment/automation/tsconfig.app.json"
+      }
+    }
+  }
+}

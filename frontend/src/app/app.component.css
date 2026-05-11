@@ -1,0 +1,29 @@
+.form-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.head form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 50px;
+  background-color: bisque;
+  width: 800px;
+  height: 1080px;
+  border-radius: 30px;
+  padding: 50px;
+}
+.head form button {
+  background-color: aqua;
+  width: 200px;
+  height: 50px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1.5rem;
+}
+.side {
+  margin-right: 500px;
+  margin-top: 50px;
+}

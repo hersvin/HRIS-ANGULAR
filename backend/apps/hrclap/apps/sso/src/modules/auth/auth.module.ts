@@ -1,0 +1,32 @@
+import { Module } from '@nestjs/common';
+import { AuthService } from './auth.service';
+import { AuthController } from './auth.controller';
+import { TypegooseModule } from 'nestjs-typegoose';
+import {
+  SSOAccount,
+  SSOAccountContact,
+  SSOAccountCredential,
+  SSOOrganization,
+  RecruitmentWorkspace,
+  RecruitmentWorkspaceSpace,
+  SSOTokenVerification,
+  RecruitmentWorkspaceSpaceSpaceAssignedAccount,
+} from 'apps/hrclap/common/databases';
+
+@Module({
+  imports: [
+    TypegooseModule.forFeature([
+      SSOAccount,
+      SSOAccountContact,
+      SSOAccountCredential,
+      SSOOrganization,
+      SSOTokenVerification,
+      RecruitmentWorkspace,
+      RecruitmentWorkspaceSpace,
+      RecruitmentWorkspaceSpaceSpaceAssignedAccount,
+    ]),
+  ],
+  controllers: [AuthController],
+  providers: [AuthService],
+})
+export class AuthModule {}

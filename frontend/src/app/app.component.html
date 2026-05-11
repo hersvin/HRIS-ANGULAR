@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curriculum Vitae Maker</title>
+  </head>
+  <body>
+    <div class="form-container">
+      <div class="head">
+        <form (ngSubmit)="submitForm()">
+          <h1>Your Information</h1>
+          <label for="name">First Name:</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Input your First Name"
+            [(ngModel)]="cvData.name"
+          />
+
+          <label for="name">Middle Name:</label>
+          <input
+            type="text"
+            name="mName"
+            id="mName"
+            placeholder="Input your Middle Name"
+            [(ngModel)]="cvData.mName"
+          />
+          <label for="name">Last Name:</label>
+          <input
+            type="text"
+            name="lName"
+            id="lName"
+            placeholder="Input your Last Name"
+            [(ngModel)]="cvData.lName"
+          /><label for="name">Age:</label>
+          <input
+            type="text"
+            name="age"
+            id="age"
+            placeholder="Input your Age"
+            [(ngModel)]="cvData.age"
+          />
+          <button type="submit">Submit</button>
+          <!-- 
+         
+          
+          <label for="name">Address:</label>
+          <input type="text" placeholder="Input your Address" />
+          <label for="name">Contact Number:</label>
+          <input type="text" placeholder="Input your Address" />
+          <label for="name">Email:</label>
+          <input type="text" placeholder="Input your Email" /> -->
+        </form>
+      </div>
+      <!-- <div class="body">
+        <h1>Work Experiences</h1>
+        <input type="text" />
+        <input type="text" />
+        <input type="text" />
+        <h1>Education</h1>
+        <input type="text" />
+        <input type="text" />
+        <input type="text" />
+      </div>
+      <div class="side">
+        <h1>Skills</h1>
+        <input type="text" />
+        <input type="text" />
+        <input type="text" />
+        <h1>Contacts</h1>
+        <input type="text" />
+        <input type="text" />
+        <input type="text" />
+      </div> -->
+      <!-- <div class="side">
+        <h2>Submitted Data:</h2>
+        <p>
+          <strong>Name:</strong> {{ cvData.name }} {{ cvData.mName }}
+          {{ cvData.lName }}
+        </p>
+        <p><strong>Email:</strong> {{ cvData.age }}</p>
+      </div> -->
+    </div>
+  </body>
+</html>

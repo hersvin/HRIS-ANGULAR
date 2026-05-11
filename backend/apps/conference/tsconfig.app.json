@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "declaration": false,
+    "outDir": "../../dist/apps/conference",
+    "typeRoots": ["../../custom.d.ts", "custom.d.ts"]
+  },
+  "typeRoots": ["../../custom.d.ts", "custom.d.ts"],
+  "exclude": ["node_modules", "dist", "test", "**/*spec.ts"]
+}

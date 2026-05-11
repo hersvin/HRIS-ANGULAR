@@ -1,0 +1,28 @@
+Users
+    Personal Information
+    Address Info
+    Emergency Contact
+    Bank Information
+
+
+Job
+    Employment Information
+    Job Timeline
+    Work Schedule
+    Job History
+
+Payroll
+
+Documents
+    Contracts
+    Personal Documents
+    Payslips
+
+Dependents
+
+
+Settings
+    Account Settings
+        Timezone
+    Privacy
+        Who can see my other info
